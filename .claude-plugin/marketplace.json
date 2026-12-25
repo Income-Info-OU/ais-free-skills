@@ -1,0 +1,12 @@
+{
+  "name": "ais-skills",
+  "owner": { "name": "AIS (ai-skills.ee)" },
+  "description": "Free skills from AIS for setting up and running an online business.",
+  "plugins": [
+    {
+      "name": "ais-free-skills",
+      "source": "./",
+      "description": "Skills that follow the levels of the AIS Stack Builder. First skill: domain, DNS and email records. You make every account change yourself."
+    }
+  ]
+}

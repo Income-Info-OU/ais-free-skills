@@ -1,0 +1,10 @@
+{
+  "name": "ais-free-skills",
+  "displayName": "AIS Free Skills",
+  "version": "1.0.0",
+  "description": "Free skills for setting up and running an online business, following the levels of the AIS Stack Builder. First skill: domain, DNS and email records.",
+  "author": { "name": "AIS (ai-skills.ee)" },
+  "homepage": "https://stack.ai-skills.ee",
+  "license": "MIT",
+  "keywords": ["small-business", "solo-founder", "domain", "dns", "email"]
+}
